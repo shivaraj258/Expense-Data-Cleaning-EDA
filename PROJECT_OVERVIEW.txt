@@ -1,0 +1,3 @@
+Expense Data Cleaning & Exploratory Analysis
+Distinctive feature: transparent cleaning audit trail.
+Start: read README.md; install requirements; run python analysis.py; run python -m unittest -v test_analysis.py.

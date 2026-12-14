@@ -1,0 +1,11 @@
+{
+  "input_rows": 18,
+  "exact_duplicates_removed": 0,
+  "transaction_duplicates_removed": 1,
+  "invalid_or_missing_dates_removed": 1,
+  "missing_or_invalid_amounts_removed": 1,
+  "negative_amounts_removed": 1,
+  "missing_categories_filled": 1,
+  "output_rows": 14,
+  "rows_removed_total": 4
+}

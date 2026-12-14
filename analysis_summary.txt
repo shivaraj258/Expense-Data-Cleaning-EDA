@@ -1,0 +1,6 @@
+Transactions: 14
+Total Spend: 2989.0
+Average Expense: 213.5
+Median Expense: 170.0
+Largest Expense: 520.0
+Smallest Expense: 60.0
